@@ -187,7 +187,7 @@ if __name__ == '__main__':
     fisher_threshold = 0.1
 
     #read files
-    directory = r"G:\Transaction\Codes\CARE\Workstation\RawData_A\microservice\test"
+    directory = r"G:\Transaction\Codes\CARE\Workstation\RawData_A\microservice\double_roots"
     files = [os.path.join(directory, filename) for filename in os.listdir(directory)]
 
     # Convert file paths to tasks (each task is a tuple)

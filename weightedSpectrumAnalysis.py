@@ -103,17 +103,17 @@ def process_file(file_path):
     list_of_candiates = {}
     for node in set(at_graph.nodes()) | set(nt_graph.nodes()):
         try:
-            # #ochiai
+        # #ochiai
             list_of_candiates[node] = (O_ef_weighted.get(node, 0)) / math.sqrt(
                 (O_ef_weighted.get(node, 0) + O_ep_weighted.get(node, 0)) * (
                         O_ef_weighted.get(node, 0) + O_nf_weighted.get(node, 0)))
 
         # Dstar2
-          #     list_of_candiates[node] =(O_ef_weighted.get(node, 0)**2.0)/(O_ep_weighted.get(node, 0)+O_nf_weighted.get(node, 0))
+              # list_of_candiates[node] =(O_ef_weighted.get(node, 0)**2.0)/(O_ep_weighted.get(node, 0)+O_nf_weighted.get(node, 0))
 
 
         # RussellRao
-        #         list_of_candiates[node] =O_ef_weighted.get(node, 0)/(O_ef_weighted.get(node, 0)+O_nf_weighted.get(node, 0)+O_ep_weighted.get(node, 0)+O_np_weighted.get(node, 0))
+         #        list_of_candiates[node] =O_ef_weighted.get(node, 0)/(O_ef_weighted.get(node, 0)+O_nf_weighted.get(node, 0)+O_ep_weighted.get(node, 0)+O_np_weighted.get(node, 0))
 
         # M2
          #          list_of_candiates[node] = O_ef_weighted.get(node, 0)/(O_ef_weighted.get(node, 0)+O_np_weighted.get(node, 0)+(2*O_ep_weighted.get(node, 0))+(2*O_nf_weighted.get(node, 0)))

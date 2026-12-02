@@ -27,7 +27,7 @@ from trainticket_config import FEATURE_NAMES
 DEBUG = True
 
 # ---------------------------------------------------------------- 路径（与原脚本一致）
-INPUT_DIR = r"G:\Transaction\Codes\CARE\Workstation\RawData_A\microservice\test"
+INPUT_DIR = r"G:\Transaction\Codes\CARE\Workstation\RawData_A\microservice\double_roots"
 FEATURES_DIR = r"G:\Transaction\Codes\CARE\Workstation\features"
 OUTPUT_DIR = r"G:\Transaction\Codes\CARE\Workstation\NewLabeld_alpha_final"
 # 有 uninjected（无故障）数据时填它的目录，检测走论文的 3σ 口径；留 None 则走绝对 SLO

@@ -1,9 +1,8 @@
-# 本仓库只保存代码（4 个 Python 脚本）。
-#
-# 原始数据 RawData_A/ 下共有 215 个 .pkl（约 790 MB），其中
-# uninjection/3.pkl（252 MB）和 uninjection/4.pkl（267 MB）超过 GitHub
-# 单文件 100 MB 的硬限制，因此全部未纳入版本库。
-# 需要数据请按 RawData_A/readme.md 说明另行获取，放到本地的 RawData_A/ 下即可。
+# 忽略的产物
+*~$*
+RawData_A.zip
+RawData_A.part*
 
+# 原始数据（pkl）
 *.pkl
 RawData_A/**/*.pkl
